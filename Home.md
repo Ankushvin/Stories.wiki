@@ -14,6 +14,7 @@ Next day when we reached office. HR approached him they were ready with bond for
 
 I felt very bad that I wouldn't be able to do something for him. :>
 
+-> How people can play with courier? 
 ->What is fault of victim? 
 ->Is it right way to bind the talent by bond? 
 
@@ -24,7 +25,7 @@ Now I can only say to him. Don't think about the past. Leave this incident as a 
 
 ----Better luck next time buddy(victim) I am sure you will rock one day.
 
-Thanks reader for reading this blob. I couldn't able to share this incident on social website since he stopped me for doing this. So I felt better to share with IT people who are connected to me. 
+Thanks reader for reading this blob. I couldn't able to share this incident on social website since he stopped me for doing this. So I felt better to share with IT people who are connected to me. Today I got chance to share with you . 
 
 - BR,
 Ankush
