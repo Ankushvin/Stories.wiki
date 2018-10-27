@@ -1,5 +1,5 @@
 
-Story about: <Is it right way to bind the talent with bond>
+Story about: Is it right way to bind the talent with bond!!!
 This is a story or incident about of one of my close friend's relative son. First of all I will introduce him without disclosing of person name. He has done Btech+MBA from well know college. He was working with government organization who works for networking monitoring and management in his home town. He is only son of his parents. 
 
 Few days back he got a call from well know IT company from Bangalore for an interview. He got selected after clearing a 5 telephonic rounds. They offered handsome amount in package for 2 year of experience guy. After discuss with his parents he took a right decision to come out from comfort zone and do better for his courier. He went through the full offer letter and also had a nice interaction with HR regarding about company policies. So after all this he put down the paper in current company as a government organization. As he mentioned to me it was very difficult to come out from his home town since he has done schooling+college from his home town itself. He accepted the offer and took nice step towards his better courier. It reminds me a line: "sometimes the smallest step in the right direction ends up being the biggest step of your life"
